@@ -52,11 +52,11 @@
     .title { display: inline-block; margin-top: 2mm; font-size: 11.5pt; font-weight: 600; color: #0369a1; }
     .summary { margin-top: 5mm; color: #334155; font-size: 9.8pt; }
     .main h2 {
-      display: flex; align-items: center; gap: 3mm; margin: 7.5mm 0 3.5mm;
+      display: flex; align-items: center; gap: 3mm; margin: 6mm 0 3mm;
       font: 700 11pt 'Space Grotesk', sans-serif; color: #0f172a;
     }
     .main h2::after { content: ''; flex: 1; height: 1px; background: #e2e8f0; }
-    .item { margin-bottom: 4.5mm; }
+    .item { margin-bottom: 4mm; }
     .item-head { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
     .item h3 { font-size: 10.3pt; font-weight: 700; color: #0f172a; }
     .item .meta { font-size: 8.2pt; color: #64748b; white-space: nowrap; }
@@ -97,19 +97,19 @@
       <h2>Skills</h2>
       <div class="skill-group">
         <h3>Languages</h3>
-        <ul class="chips"><li>TypeScript</li><li>JavaScript</li><li>Go</li><li>SQL</li><li>HTML</li><li>CSS</li></ul>
+        <ul class="chips"><li>TypeScript</li><li>JavaScript</li><li>Python</li><li>Go</li><li>SQL</li><li>HTML</li><li>CSS</li></ul>
       </div>
       <div class="skill-group">
         <h3>Frameworks</h3>
-        <ul class="chips"><li>React</li><li>Svelte / SvelteKit</li><li>Tailwind CSS</li></ul>
+        <ul class="chips"><li>React</li><li>Django</li><li>Svelte / SvelteKit</li><li>Tailwind CSS</li></ul>
       </div>
       <div class="skill-group">
         <h3>Backend &amp; data</h3>
-        <ul class="chips"><li>Go</li><li>REST APIs</li><li>MySQL</li></ul>
+        <ul class="chips"><li>Python</li><li>Django</li><li>Go</li><li>REST APIs</li><li>MySQL</li></ul>
       </div>
       <div class="skill-group">
         <h3>Tools</h3>
-        <ul class="chips"><li>Git &amp; GitHub</li><li>GitHub Actions</li><li>Vite</li><li>Vitest</li><li>VS Code</li><li>PWA</li></ul>
+        <ul class="chips"><li>Git &amp; GitHub</li><li>Docker</li><li>GitHub Actions</li><li>Vite</li><li>Vitest</li><li>VS Code</li><li>PWA</li></ul>
       </div>
       <div class="skill-group">
         <h3>AI-assisted development</h3>
@@ -117,7 +117,7 @@
       </div>
       <div class="skill-group">
         <h3>Currently learning</h3>
-        <ul class="chips learn"><li>Python</li><li>Next.js</li><li>Node.js</li><li>PostgreSQL</li><li>Docker</li></ul>
+        <ul class="chips learn"><li>Next.js</li><li>Node.js</li><li>PostgreSQL</li></ul>
       </div>
     </aside>
 
@@ -126,7 +126,7 @@
       <p class="title">AI-Assisted Junior Software Developer</p>
       <p class="summary">
         Junior software developer from Cebu City, Philippines. I build complete web apps, from the database to the interface,
-        with TypeScript, React, SvelteKit, Go and MySQL. I use AI coding tools (Claude Code, Cursor, Codex) to deliver
+        with TypeScript, React, Python/Django, Go and MySQL. I use AI coding tools (Claude Code, Cursor, Codex) to deliver
         faster, and I review, test and understand every line I ship. I'm looking for a team where I can contribute from day one
         and keep growing alongside experienced engineers.
       </p>
@@ -163,25 +163,24 @@
       <h2>Company projects</h2>
       <div class="item">
         <div class="item-head">
-          <h3>Water Assistant System</h3>
-          <span class="private">Confidential</span>
+          <h3>HR &amp; Payroll System</h3>
+          <span class="meta">Company · 80+ commits</span>
         </div>
-        <div class="item-head" style="margin-top:2.5mm">
-          <h3>BRT</h3>
-          <span class="private">Confidential</span>
-        </div>
-        <ul class="bullets" style="margin-top:2mm">
-          <li>Contributed to company systems across the frontend and the backend. Details and source code are confidential.</li>
+        <p class="sub">Built on the open-source Horilla HRMS (Python/Django) · code is private</p>
+        <ul class="bullets">
+          <li>Philippine payroll: SSS, PhilHealth and Pag-IBIG contributions, government ID fields, pay-period calculations and approval safeguards.</li>
+          <li>Redesigned employee and HR screens: dashboards, attendance, leave, payslips, approvals inbox, analytics, sign-in pages.</li>
+          <li>Production readiness: MySQL 8.4 support, Docker deployment, company data isolation, notifications, pre-launch audit fixes.</li>
         </ul>
+        <p class="stack"><b>Stack:</b> Python, Django, MySQL, Docker, JavaScript, HTML/CSS</p>
       </div>
-
-      <h2>How I work</h2>
-      <ul class="steps">
-        <li><b>1. Plan</b><span>Start from requirements; break features into small tasks.</span></li>
-        <li><b>2. Build with AI</b><span>Scaffold and explore APIs with AI tools.</span></li>
-        <li><b>3. Review</b><span>Read every change; rewrite what doesn't fit.</span></li>
-        <li><b>4. Test &amp; ship</b><span>Test, fix and commit in small, clear steps.</span></li>
-      </ul>
+      <div class="item">
+        <div class="item-head">
+          <h3>Water Assistant System · BRT</h3>
+          <span class="private">Confidential</span>
+        </div>
+        <p class="stack" style="margin-top:1mm">Contributed across the frontend and the backend. Details and source code are confidential.</p>
+      </div>
     </main>
   </div>
 </body>

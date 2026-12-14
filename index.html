@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Eugen Taborada · AI-Assisted Junior Software Developer</title>
-  <meta name="description" content="Eugen Taborada is an AI-assisted junior software developer in Cebu City, Philippines, who builds with React, TypeScript, SvelteKit, Go and MySQL. Open to junior developer roles, remote or on-site." />
+  <meta name="description" content="Eugen Taborada is an AI-assisted junior software developer in Cebu City, Philippines, who builds with React, TypeScript, Python/Django, Go and MySQL. Open to junior developer roles, remote or on-site." />
   <meta property="og:title" content="Eugen Taborada · AI-Assisted Junior Software Developer" />
   <meta property="og:description" content="I build web apps with AI and still review, test and understand every line I ship. Open to junior developer roles." />
   <meta property="og:url" content="https://eugentaborada3-lang.github.io/" />
@@ -27,7 +27,7 @@
     "url": "https://eugentaborada3-lang.github.io/",
     "address": { "@type": "PostalAddress", "addressLocality": "Cebu City", "addressCountry": "PH" },
     "sameAs": ["https://github.com/eugentaborada3-lang"],
-    "knowsAbout": ["TypeScript", "JavaScript", "React", "Svelte", "Go", "MySQL", "Tailwind CSS", "AI-assisted development"]
+    "knowsAbout": ["TypeScript", "JavaScript", "React", "Svelte", "Python", "Django", "Go", "MySQL", "Docker", "Tailwind CSS", "AI-assisted development"]
   }
   </script>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230ea5e9'/><text x='50' y='66' font-family='Arial' font-weight='700' font-size='46' text-anchor='middle' fill='white'>ET</text></svg>" />
@@ -92,7 +92,7 @@
         </h1>
         <p class="lead">
           I build complete web apps, from the database to the interface, with <strong>React</strong>, <strong>TypeScript</strong>,
-          <strong>SvelteKit</strong>, <strong>Go</strong> and <strong>MySQL</strong>. AI helps me ship faster. I review, test and understand every line I deliver.
+          <strong>Python/Django</strong>, <strong>Go</strong> and <strong>MySQL</strong>. AI helps me ship faster. I review, test and understand every line I deliver.
         </p>
         <div class="cta">
           <a class="btn btn-primary" href="#contact">
@@ -138,7 +138,7 @@
 
     <!-- QUICK FACTS STRIP -->
     <section class="container strip" aria-label="Quick facts">
-      <div class="strip-item"><strong>4 projects</strong><span>2 live demos · 2 company</span></div>
+      <div class="strip-item"><strong>5 projects</strong><span>2 live demos · 3 company</span></div>
       <div class="strip-item"><strong>Full-stack</strong><span>Frontend + backend</span></div>
       <div class="strip-item"><strong>AI + human</strong><span>Every line reviewed</span></div>
       <div class="strip-item"><strong>Cebu · Remote</strong><span>Flexible setup</span></div>
@@ -187,7 +187,7 @@
       <div class="section-head">
         <p class="kicker">Projects</p>
         <h2>What I've worked on</h2>
-        <p class="section-sub">Personal projects come with a live demo and source code. Company projects are listed by title only. Out of respect for my employer, their details and code are confidential.</p>
+        <p class="section-sub">Personal projects come with a live demo and source code. For company projects I describe only my own contributions. Out of respect for my employer, client details and code stay confidential.</p>
       </div>
 
       <div class="project-grid">
@@ -237,6 +237,33 @@
         </article>
 
         <!-- TODO: add personal projects by copying this article -->
+
+        <article class="project project-wide">
+          <div class="hr-preview" aria-hidden="true">
+            <div class="hr-slip">
+              <div class="hr-slip-head"><b></b><i>Payslip</i></div>
+              <div class="hr-row"><span>Basic pay</span><em></em></div>
+              <div class="hr-row"><span>SSS</span><em class="ded"></em></div>
+              <div class="hr-row"><span>PhilHealth</span><em class="ded"></em></div>
+              <div class="hr-row"><span>Pag-IBIG</span><em class="ded"></em></div>
+              <div class="hr-row hr-total"><span>Net pay</span><em></em></div>
+            </div>
+            <div class="lock lock-sm">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-label"><span class="chip chip-private">Company project</span> Code is private · 80+ commits</p>
+            <h3>HR &amp; Payroll System</h3>
+            <p>A full HR and payroll platform for Philippine companies, built on top of the open-source Horilla HRMS (Python/Django). My contributions:</p>
+            <ul class="bullets">
+              <li><strong>Philippine payroll:</strong> SSS, PhilHealth and Pag-IBIG contributions, government ID fields, pay-period calculations and approval safeguards</li>
+              <li><strong>UI redesign:</strong> simpler employee and HR screens: home dashboards, attendance, leave, payslips, an approvals inbox, analytics and sign-in pages</li>
+              <li><strong>Production readiness:</strong> MySQL 8.4 support, Docker deployment, company data isolation, approval notifications and pre-launch audit fixes</li>
+            </ul>
+            <ul class="tags"><li>Python</li><li>Django</li><li>MySQL</li><li>Docker</li><li>JavaScript</li><li>HTML/CSS</li></ul>
+          </div>
+        </article>
 
         <article class="project project-private">
           <div class="redacted" aria-hidden="true">
@@ -309,10 +336,12 @@
       <ul class="lang-grid">
         <li class="lang" style="--c:#3178c6"><span class="lang-mark">TS</span><div><strong>TypeScript</strong><small>Typed, modern JavaScript</small></div></li>
         <li class="lang" style="--c:#e6b800"><span class="lang-mark">JS</span><div><strong>JavaScript</strong><small>ES2023+, browser &amp; tooling</small></div></li>
+        <li class="lang" style="--c:#3776ab"><span class="lang-mark">Py</span><div><strong>Python</strong><small>Django apps &amp; payroll logic</small></div></li>
         <li class="lang" style="--c:#00a7d0"><span class="lang-mark">Go</span><div><strong>Go</strong><small>Fast, simple backends</small></div></li>
         <li class="lang" style="--c:#e8743b"><span class="lang-mark">SQL</span><div><strong>SQL</strong><small>MySQL schemas &amp; queries</small></div></li>
         <li class="lang" style="--c:#ff3e00"><span class="lang-mark">Sv</span><div><strong>Svelte</strong><small>Svelte 5 &amp; SvelteKit</small></div></li>
         <li class="lang" style="--c:#149eca"><span class="lang-mark">⚛</span><div><strong>React</strong><small>Hooks, components, Tailwind</small></div></li>
+        <li class="lang" style="--c:#e44d26"><span class="lang-mark">&lt;/&gt;</span><div><strong>HTML &amp; CSS</strong><small>Semantic, responsive UI</small></div></li>
       </ul>
 
       <h3 class="skills-sub">Frameworks &amp; tools</h3>
@@ -323,11 +352,11 @@
         </div>
         <div class="skill-group">
           <h3><span class="sg-dot" style="--c:#a78bfa"></span>Backend &amp; data</h3>
-          <ul class="tags"><li>Go</li><li>REST APIs</li><li>MySQL</li></ul>
+          <ul class="tags"><li>Python</li><li>Django</li><li>Go</li><li>REST APIs</li><li>MySQL</li></ul>
         </div>
         <div class="skill-group">
           <h3><span class="sg-dot" style="--c:#34d399"></span>Tools</h3>
-          <ul class="tags"><li>Git &amp; GitHub</li><li>VS Code</li><li>npm / Vite</li><li>Vitest</li><li>GitHub Actions</li><li>PWA</li></ul>
+          <ul class="tags"><li>Git &amp; GitHub</li><li>Docker</li><li>VS Code</li><li>npm / Vite</li><li>Vitest</li><li>GitHub Actions</li><li>PWA</li></ul>
         </div>
         <div class="skill-group">
           <h3><span class="sg-dot" style="--c:#f472b6"></span>AI-assisted dev</h3>
@@ -341,7 +370,7 @@
           <p>Always growing. These are the tools I'm adding next:</p>
         </div>
         <ul class="tags">
-          <li>Python</li><li>Next.js</li><li>Node.js</li><li>PostgreSQL</li><li>Docker</li>
+          <li>Next.js</li><li>Node.js</li><li>PostgreSQL</li>
         </ul>
       </div>
     </section>
@@ -364,7 +393,7 @@
         </div>
         <ul class="facts">
           <li><span>Role</span>AI-Assisted Junior Software Developer</li>
-          <li><span>Stack</span>SvelteKit · TypeScript · Go · MySQL</li>
+          <li><span>Stack</span>React · TypeScript · Python/Django · Go · MySQL</li>
           <li><span>Location</span>Cebu City, Philippines</li>
           <li><span>Work setup</span>Remote · On-site · Hybrid</li>
           <li><span>Status</span><em class="status"><span class="pulse"></span>Available now</em></li>
