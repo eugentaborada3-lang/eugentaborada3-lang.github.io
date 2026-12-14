@@ -482,3 +482,10 @@ a.project-preview { cursor: pointer; }
 .jt-col b.s { height: 18px; }
 .jt-col b.hl { border-color: #8b5cf6; box-shadow: 0 6px 14px -6px rgba(139, 92, 246, 0.6); transform: rotate(-3deg); }
 .project-links { display: flex; gap: 1.25rem; }
+
+/* "Built with AI" row on project cards */
+.ai-built { display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem 0.75rem; padding: 0.7rem 0.9rem; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--border); }
+.ai-built-label { font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.ai-tools { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; font-size: 0.86rem; font-weight: 600; }
+.ai-tools li { display: inline-flex; align-items: center; gap: 0.4rem; }
+.ai-tools i { width: 8px; height: 8px; border-radius: 50%; background: var(--t); box-shadow: 0 0 8px var(--t); }
