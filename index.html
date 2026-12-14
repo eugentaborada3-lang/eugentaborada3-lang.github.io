@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Junior Full-Stack Developer · Portfolio</title>
+  <meta name="description" content="Portfolio of a junior full-stack developer who builds with SvelteKit, TypeScript and Go, and works with AI tools." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💧</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    // Apply saved theme before paint to avoid a flash
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">&lt;dev /&gt;</a>
+      <nav aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#ai">How I work</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light theme">
+        <span class="icon-sun">☀</span><span class="icon-moon">☾</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container">
+      <p class="eyebrow"><span class="dot"></span> Open to junior developer roles</p>
+      <h1>Hi there 👋<br />I build <span class="grad">web apps that solve real problems</span>.</h1>
+      <p class="lead">
+        I'm a junior full-stack developer working with <strong>SvelteKit</strong>, <strong>TypeScript</strong> and <strong>Go</strong>.
+        I use AI tools to move faster, and I still review, test and understand every line I ship.
+      </p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#projects">View my work</a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        <!-- TODO: add resume.pdf to this folder, then uncomment -->
+        <!-- <a class="btn btn-ghost" href="resume.pdf" target="_blank" rel="noopener">Resume</a> -->
+      </div>
+      <ul class="socials">
+        <li><a href="https://github.com/eugentaborada3-lang" target="_blank" rel="noopener">GitHub ↗</a></li>
+      </ul>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container">
+      <h2 class="section-title"><span class="num">01.</span> About me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <!-- TODO: rewrite this in your own words: your background, how you got into coding, what you enjoy -->
+          <p>
+            I'm a developer early in my career, and I like turning messy, real-world processes into clean, usable software.
+            My main project right now is a management system for water utilities. It covers everything from the admin dashboards
+            to the screens meter readers use in the field.
+          </p>
+          <p>
+            I learn by building. I pick a real problem, break it into small pieces, and ship. AI tools are part of my workflow,
+            and the goal is always to understand the code well enough to explain and maintain it myself.
+          </p>
+          <p>
+            I'm looking for a team where I can contribute from day one, learn from experienced engineers, and grow into a strong
+            full-stack developer.
+          </p>
+        </div>
+        <ul class="facts">
+          <li><span>Focus</span>Full-stack web</li>
+          <li><span>Stack</span>SvelteKit · TS · Go · MySQL</li>
+          <li><span>Work</span>Remote or on-site</li>
+          <li><span>Status</span>Available now</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container">
+      <h2 class="section-title"><span class="num">02.</span> Projects</h2>
+
+      <article class="project featured">
+        <div class="project-visual" aria-hidden="true">
+          <div class="mock">
+            <div class="mock-bar"><i></i><i></i><i></i></div>
+            <div class="mock-body">
+              <div class="mock-side">
+                <b></b><b></b><b></b><b></b><b></b>
+              </div>
+              <div class="mock-main">
+                <div class="mock-stats"><span></span><span></span><span></span></div>
+                <div class="mock-chart">
+                  <em style="height:40%"></em><em style="height:65%"></em><em style="height:50%"></em>
+                  <em style="height:80%"></em><em style="height:60%"></em><em style="height:90%"></em><em style="height:72%"></em>
+                </div>
+                <div class="mock-rows"><span></span><span></span><span></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <p class="project-label">Featured project · In progress</p>
+          <h3>Water Assistant System</h3>
+          <p>
+            A role-based management platform for local water utilities. It replaces paper records and spreadsheets
+            with one system for subscribers, meters, readings, billing and collections.
+          </p>
+          <ul class="bullets">
+            <li><strong>Four role-based experiences:</strong> Super Admin, Utility Admin, Meter Reader (mobile) and Subscriber portals</li>
+            <li><strong>Admin dashboard:</strong> subscribers, connections, meters, tariffs, staff assignment, collections and audit logs</li>
+            <li><strong>Offline-ready PWA:</strong> service worker and web manifest, so meter readers can work in the field with patchy signal</li>
+            <li><strong>Requirements-first:</strong> built against a written requirements document that is the project's source of truth</li>
+          </ul>
+          <ul class="tags">
+            <li>SvelteKit</li><li>Svelte 5</li><li>TypeScript</li><li>Go</li><li>MySQL</li><li>PWA</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/eugentaborada3-lang/webappwas" target="_blank" rel="noopener">Code ↗</a>
+            <!-- TODO: add a live demo link once deployed (e.g. Vercel / Netlify) -->
+            <!-- <a href="https://your-demo-url" target="_blank" rel="noopener">Live demo ↗</a> -->
+          </div>
+        </div>
+      </article>
+
+      <!-- TODO: add more projects by copying a .card block below -->
+      <div class="cards">
+        <article class="card">
+          <p class="project-label">Portfolio</p>
+          <h3>This website</h3>
+          <p>A fast, accessible, single-page portfolio in plain HTML, CSS and JavaScript, with a dark/light theme, responsive layout and no build step.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="project-links">
+            <a href="https://github.com/eugentaborada3-lang" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </article>
+        <article class="card card-dashed">
+          <p class="project-label">Next up</p>
+          <h3>More on the way</h3>
+          <p>I'm always building something new. Follow along on GitHub to see what I'm working on.</p>
+          <div class="project-links">
+            <a href="https://github.com/eugentaborada3-lang" target="_blank" rel="noopener">GitHub profile ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- HOW I WORK WITH AI -->
+    <section id="ai" class="section container">
+      <h2 class="section-title"><span class="num">03.</span> How I work with AI</h2>
+      <p class="section-lead">
+        AI coding tools are part of how software gets built now. I use them to ship faster, and I stay responsible for the code.
+      </p>
+      <div class="steps">
+        <div class="step">
+          <span class="step-n">1</span>
+          <h3>Plan first</h3>
+          <p>I write down requirements and break features into small tasks before I prompt anything, so the AI works from a clear spec.</p>
+        </div>
+        <div class="step">
+          <span class="step-n">2</span>
+          <h3>Build with AI</h3>
+          <p>I use AI assistants to scaffold, explore unfamiliar APIs and handle boilerplate, which leaves me more time for the hard problems.</p>
+        </div>
+        <div class="step">
+          <span class="step-n">3</span>
+          <h3>Review everything</h3>
+          <p>I read every change, make sure I understand it, and rewrite what doesn't fit. If I can't explain it, I don't ship it.</p>
+        </div>
+        <div class="step">
+          <span class="step-n">4</span>
+          <h3>Test &amp; iterate</h3>
+          <p>I run it, break it and fix it, and I commit in small, clear steps with descriptive messages.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section container">
+      <h2 class="section-title"><span class="num">04.</span> Skills &amp; tools</h2>
+      <!-- TODO: adjust to match what you actually know -->
+      <div class="skills">
+        <div class="skill-group">
+          <h3>Frontend</h3>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li><li>Svelte / SvelteKit</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Backend &amp; data</h3>
+          <ul class="tags"><li>Go</li><li>REST APIs</li><li>MySQL</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Tools</h3>
+          <ul class="tags"><li>Git &amp; GitHub</li><li>VS Code</li><li>npm / Vite</li><li>PWA / Service Workers</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>AI-assisted dev</h3>
+          <ul class="tags"><li>Claude Code</li><li>Prompting &amp; specs</li><li>Code review</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container contact">
+      <h2 class="section-title center"><span class="num">05.</span> Let's work together</h2>
+      <p class="section-lead center">
+        I'm actively looking for junior developer roles and internships. Do you have an opening, a question, or just want to say hi?
+        My inbox is open.
+      </p>
+      <a class="btn btn-primary btn-lg" href="https://github.com/eugentaborada3-lang" target="_blank" rel="noopener">Find me on GitHub</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> · Built with HTML, CSS &amp; JS.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
