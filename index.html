@@ -164,39 +164,30 @@
       <div class="section-head">
         <p class="kicker">Projects</p>
         <h2>What I've worked on</h2>
-        <p class="section-sub">Company projects are listed by title only. Out of respect for my employer, their details and code are confidential.</p>
+        <p class="section-sub">Personal projects come with a live demo and source code. Company projects are listed by title only. Out of respect for my employer, their details and code are confidential.</p>
       </div>
 
       <div class="project-grid">
-        <article class="project project-private">
-          <div class="redacted" aria-hidden="true">
-            <span style="width:72%"></span><span style="width:90%"></span><span style="width:55%"></span>
-            <div class="lock">
-              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+        <article class="project project-featured">
+          <a class="project-preview jt-preview" href="https://eugentaborada3-lang.github.io/job-tracker/" target="_blank" rel="noopener" aria-label="Open Job Tracker live demo">
+            <div class="jt-board" aria-hidden="true">
+              <div class="jt-col"><i style="--d:#94a3b8"></i><b></b><b class="s"></b></div>
+              <div class="jt-col"><i style="--d:#0ea5e9"></i><b></b><b></b></div>
+              <div class="jt-col"><i style="--d:#8b5cf6"></i><b class="hl"></b></div>
+              <div class="jt-col"><i style="--d:#10b981"></i><b></b></div>
+            </div>
+          </a>
+          <div class="project-body">
+            <p class="project-label"><span class="chip">Personal</span> Live demo</p>
+            <h3>Job Tracker</h3>
+            <p>A kanban board for managing a job search. You can drag applications from Applied to Interview to Offer, track your response rate, search and filter, and export your data. Everything is saved in the browser.</p>
+            <ul class="tags"><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>dnd-kit</li><li>Vitest</li><li>GitHub Actions</li></ul>
+            <div class="project-links">
+              <a href="https://eugentaborada3-lang.github.io/job-tracker/" target="_blank" rel="noopener">Live demo ↗</a>
+              <a href="https://github.com/eugentaborada3-lang/job-tracker" target="_blank" rel="noopener">Source ↗</a>
             </div>
           </div>
-          <div class="project-body">
-            <p class="project-label"><span class="chip chip-private">Confidential</span> Company project</p>
-            <h3>Water Assistant System</h3>
-            <p>Details and source code are private.</p>
-          </div>
         </article>
-
-        <article class="project project-private">
-          <div class="redacted" aria-hidden="true">
-            <span style="width:85%"></span><span style="width:60%"></span><span style="width:78%"></span>
-            <div class="lock">
-              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-            </div>
-          </div>
-          <div class="project-body">
-            <p class="project-label"><span class="chip chip-private">Confidential</span> Company project</p>
-            <h3>BRT</h3> <!-- TODO: full project name if you want, e.g. "BRT System" -->
-            <p>Details and source code are private.</p>
-          </div>
-        </article>
-
-        <!-- TODO: add personal projects by copying this article -->
         <article class="project">
           <div class="project-preview" aria-hidden="true">
             <div class="mini-browser">
@@ -215,6 +206,35 @@
             <div class="project-links">
               <a href="https://github.com/eugentaborada3-lang/eugentaborada3-lang.github.io" target="_blank" rel="noopener">Source ↗</a>
             </div>
+          </div>
+        </article>
+
+        <!-- TODO: add personal projects by copying this article -->
+
+        <article class="project project-private">
+          <div class="redacted" aria-hidden="true">
+            <span style="width:72%"></span><span style="width:90%"></span><span style="width:55%"></span>
+            <div class="lock">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-label"><span class="chip chip-private">Confidential</span> Company project</p>
+            <h3>Water Assistant System</h3>
+            <p>Details and source code are private.</p>
+          </div>
+        </article>
+        <article class="project project-private">
+          <div class="redacted" aria-hidden="true">
+            <span style="width:85%"></span><span style="width:60%"></span><span style="width:78%"></span>
+            <div class="lock">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-label"><span class="chip chip-private">Confidential</span> Company project</p>
+            <h3>BRT</h3> <!-- TODO: full project name if you want, e.g. "BRT System" -->
+            <p>Details and source code are private.</p>
           </div>
         </article>
       </div>
@@ -265,14 +285,14 @@
         <li class="lang" style="--c:#00a7d0"><span class="lang-mark">Go</span><div><strong>Go</strong><small>Fast, simple backends</small></div></li>
         <li class="lang" style="--c:#e8743b"><span class="lang-mark">SQL</span><div><strong>SQL</strong><small>MySQL schemas &amp; queries</small></div></li>
         <li class="lang" style="--c:#ff3e00"><span class="lang-mark">Sv</span><div><strong>Svelte</strong><small>Svelte 5 &amp; SvelteKit</small></div></li>
-        <li class="lang" style="--c:#e44d26"><span class="lang-mark">&lt;/&gt;</span><div><strong>HTML &amp; CSS</strong><small>Semantic, responsive UI</small></div></li>
+        <li class="lang" style="--c:#149eca"><span class="lang-mark">⚛</span><div><strong>React</strong><small>Hooks, components, Tailwind</small></div></li>
       </ul>
 
       <h3 class="skills-sub">Frameworks &amp; tools</h3>
       <div class="skills">
         <div class="skill-group">
           <h3><span class="sg-dot" style="--c:#38bdf8"></span>Frontend</h3>
-          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li><li>Svelte / SvelteKit</li></ul>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li><li>React</li><li>Svelte / SvelteKit</li><li>Tailwind CSS</li></ul>
         </div>
         <div class="skill-group">
           <h3><span class="sg-dot" style="--c:#a78bfa"></span>Backend &amp; data</h3>
@@ -280,11 +300,11 @@
         </div>
         <div class="skill-group">
           <h3><span class="sg-dot" style="--c:#34d399"></span>Tools</h3>
-          <ul class="tags"><li>Git &amp; GitHub</li><li>VS Code</li><li>npm / Vite</li><li>PWA</li></ul>
+          <ul class="tags"><li>Git &amp; GitHub</li><li>VS Code</li><li>npm / Vite</li><li>Vitest</li><li>GitHub Actions</li><li>PWA</li></ul>
         </div>
         <div class="skill-group">
           <h3><span class="sg-dot" style="--c:#f472b6"></span>AI-assisted dev</h3>
-          <ul class="tags"><li>Claude Code</li><li>Prompting &amp; specs</li><li>AI code review</li></ul>
+          <ul class="tags"><li>Claude Code</li><li>Cursor</li><li>Codex</li><li>Prompting &amp; specs</li><li>AI code review</li></ul>
         </div>
       </div>
 
@@ -294,7 +314,7 @@
           <p>Always growing. These are the tools I'm adding next:</p>
         </div>
         <ul class="tags">
-          <li>Python</li><li>React / Next.js</li><li>Node.js</li><li>Tailwind CSS</li><li>PostgreSQL</li><li>Docker</li>
+          <li>Python</li><li>Next.js</li><li>Node.js</li><li>PostgreSQL</li><li>Docker</li>
         </ul>
       </div>
     </section>
