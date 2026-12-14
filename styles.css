@@ -218,3 +218,6 @@ h1, h2, h3 { line-height: 1.2; margin: 0; }
   .steps { grid-template-columns: 1fr; }
   .project { padding: 1.25rem; }
 }
+.contact-email { margin-top: 1.5rem; color: var(--muted); font-size: 0.95rem; }
+.contact-email a:hover, .facts a:hover { color: var(--accent); }
+.facts a { word-break: break-all; }
