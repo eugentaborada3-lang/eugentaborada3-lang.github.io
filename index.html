@@ -4,202 +4,326 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Eugen Taborada · AI-Assisted Junior Software Developer</title>
-  <meta name="description" content="Eugen Taborada is an AI-assisted junior software developer in Cebu City, Philippines, who builds with SvelteKit, TypeScript, Go and MySQL." />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💧</text></svg>" />
+  <meta name="description" content="Eugen Taborada is an AI-assisted junior software developer in Cebu City, Philippines, who builds with SvelteKit, TypeScript, Go and MySQL. Open to junior developer roles, remote or on-site." />
+  <meta property="og:title" content="Eugen Taborada · AI-Assisted Junior Software Developer" />
+  <meta property="og:description" content="I build web apps with AI and still review, test and understand every line I ship. Open to junior developer roles." />
+  <meta property="og:url" content="https://eugentaborada3-lang.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0a0f1d" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230ea5e9'/><text x='50' y='66' font-family='Arial' font-weight='700' font-size='46' text-anchor='middle' fill='white'>ET</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <script>
-    // Apply saved theme before paint to avoid a flash
     (function () {
       var t = localStorage.getItem('theme');
       if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
       document.documentElement.dataset.theme = t;
+      document.documentElement.classList.add('js');
     })();
   </script>
 </head>
 <body>
-  <header class="nav">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="bg" aria-hidden="true"><div class="bg-grid"></div><div class="glow glow-1"></div><div class="glow glow-2"></div></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
     <div class="container nav-inner">
-      <a href="#top" class="logo">&lt;eugen /&gt;</a>
-      <nav aria-label="Main">
+      <a href="#top" class="brand" aria-label="Eugen Taborada, back to top">
+        <span class="brand-mark">ET</span>
+        <span class="brand-name">Eugen Taborada</span>
+      </a>
+      <nav aria-label="Main" class="nav-menu" id="navMenu">
         <ul class="nav-links">
-          <li><a href="#about">About</a></li>
+          <li><a href="#why">Why me</a></li>
           <li><a href="#projects">Projects</a></li>
-          <li><a href="#ai">How I work</a></li>
+          <li><a href="#workflow">Workflow</a></li>
           <li><a href="#skills">Skills</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#about">About</a></li>
         </ul>
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Hire me</a>
       </nav>
-      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light theme">
-        <span class="icon-sun">☀</span><span class="icon-moon">☾</span>
-      </button>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark or light theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main id="top">
+  <main id="main">
     <!-- HERO -->
-    <section class="hero container">
-      <p class="eyebrow"><span class="dot"></span> Open to junior software developer roles · Cebu City, PH &amp; Remote</p>
-      <h1>Hi, I'm <span class="grad">Eugen Taborada</span>.<br />I build web apps that solve real problems.</h1>
-      <p class="lead">
-        I'm an <strong>AI-assisted junior software developer</strong> who builds complete, working products, from the database to the interface,
-        with <strong>SvelteKit</strong>, <strong>TypeScript</strong>, <strong>Go</strong> and <strong>MySQL</strong>. I use AI to ship faster, and I review, test and understand every line I deliver.
-      </p>
-      <div class="cta">
-        <a class="btn btn-primary" href="#projects">View my work</a>
-        <a class="btn btn-ghost" href="#contact">Get in touch</a>
-        <!-- TODO: add resume.pdf to this folder, then uncomment -->
-        <!-- <a class="btn btn-ghost" href="resume.pdf" target="_blank" rel="noopener">Resume</a> -->
+    <section class="hero container" id="top">
+      <div class="hero-text">
+        <p class="badge"><span class="pulse"></span> Available now · Cebu City, PH &amp; Remote</p>
+        <h1>
+          Hi, I'm Eugen.<br />
+          <span class="grad">AI-assisted</span> junior<br />software developer.
+        </h1>
+        <p class="lead">
+          I build complete web apps, from the database to the interface, with <strong>SvelteKit</strong>, <strong>TypeScript</strong>,
+          <strong>Go</strong> and <strong>MySQL</strong>. AI helps me ship faster. I review, test and understand every line I deliver.
+        </p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#contact">
+            Let's talk
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#projects">See my work</a>
+          <!-- TODO: add resume.pdf to this folder, then uncomment -->
+          <!-- <a class="btn btn-ghost" href="resume.pdf" target="_blank" rel="noopener">Download CV</a> -->
+        </div>
+        <ul class="hero-links">
+          <li>
+            <a href="https://github.com/eugentaborada3-lang" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+              GitHub
+            </a>
+          </li>
+          <li>
+            <a href="mailto:eugentaborada21@gmail.com">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m22 7-10 6L2 7"/></svg>
+              eugentaborada21@gmail.com
+            </a>
+          </li>
+        </ul>
       </div>
-      <ul class="socials">
-        <li><a href="https://github.com/eugentaborada3-lang" target="_blank" rel="noopener">GitHub ↗</a></li>
-        <li><a href="mailto:eugentaborada21@gmail.com">eugentaborada21@gmail.com</a></li>
-      </ul>
+
+      <!-- Terminal: shows the AI-assisted workflow -->
+      <div class="terminal" aria-label="Example of my AI-assisted workflow">
+        <div class="terminal-bar">
+          <i></i><i></i><i></i>
+          <span>~/projects/app — zsh</span>
+        </div>
+        <pre class="terminal-body" id="terminal"><code><span class="t-line"><span class="t-prompt">❯</span> ai "add validation to the signup form"</span>
+<span class="t-line t-muted">  ↳ plan: schema · error messages · tests</span>
+<span class="t-line"><span class="t-ok">✓</span> generated 3 files</span>
+<span class="t-line"><span class="t-prompt">❯</span> review --line-by-line</span>
+<span class="t-line"><span class="t-warn">!</span> rewrote edge case: empty email</span>
+<span class="t-line"><span class="t-prompt">❯</span> npm test</span>
+<span class="t-line"><span class="t-ok">✓</span> 12 passed</span>
+<span class="t-line"><span class="t-prompt">❯</span> git commit -m "feat: validate signup form"</span>
+<span class="t-line t-accent">  shipped, and I can explain every line.</span><span class="t-cursor"></span></code></pre>
+      </div>
     </section>
 
-    <!-- ABOUT -->
-    <section id="about" class="section container">
-      <h2 class="section-title"><span class="num">01.</span> About me</h2>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>
-            I'm a junior software developer from Cebu City, Philippines. I turn messy, real-world processes into clean, reliable software
-            by combining solid engineering fundamentals with modern AI tools, so I can deliver more without cutting corners on quality.
-            I've contributed to real company systems used in production, working across both the frontend and the backend.
-          </p>
-          <p>
-            I learn by building. I pick a real problem, break it into small pieces, and ship. AI tools are part of my workflow,
-            and the goal is always to understand the code well enough to explain and maintain it myself.
-          </p>
-          <p>
-            I'm looking for a team where I can contribute from day one, take ownership of features end to end, and keep growing
-            alongside experienced engineers.
-          </p>
-        </div>
-        <ul class="facts">
-          <li><span>Role</span>AI-Assisted Junior Software Developer</li>
-          <li><span>Stack</span>SvelteKit · TS · Go · MySQL</li>
-          <li><span>Location</span>Cebu City, Philippines · Remote OK</li>
-          <li><span>Email</span><a href="mailto:eugentaborada21@gmail.com">eugentaborada21@gmail.com</a></li>
-          <li><span>Status</span>Available now</li>
-        </ul>
+    <!-- QUICK FACTS STRIP -->
+    <section class="container strip" aria-label="Quick facts">
+      <div class="strip-item"><strong>2</strong><span>Company projects</span></div>
+      <div class="strip-item"><strong>Full-stack</strong><span>Frontend + backend</span></div>
+      <div class="strip-item"><strong>AI + human</strong><span>Every line reviewed</span></div>
+      <div class="strip-item"><strong>Cebu · Remote</strong><span>Flexible setup</span></div>
+    </section>
+
+    <!-- WHY HIRE ME -->
+    <section id="why" class="section container">
+      <div class="section-head">
+        <p class="kicker">Why hire me</p>
+        <h2>A junior who ships like a team of one, and stays accountable for the code.</h2>
+      </div>
+      <div class="value-grid">
+        <article class="value">
+          <div class="value-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <h3>Fast delivery with AI</h3>
+          <p>I use AI coding tools to scaffold, explore new APIs and cut boilerplate, which means features reach review sooner.</p>
+        </article>
+        <article class="value">
+          <div class="value-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <h3>Quality I own</h3>
+          <p>I read and test everything I ship. If I can't explain a line of code, it doesn't get merged.</p>
+        </article>
+        <article class="value">
+          <div class="value-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <h3>Real-world experience</h3>
+          <p>I've worked on company systems used in production, across both the frontend and the backend.</p>
+        </article>
+        <article class="value">
+          <div class="value-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l3-9 6 18 3-9h4"/></svg>
+          </div>
+          <h3>Learns fast</h3>
+          <p>I pick up new tools quickly, take feedback well, and enjoy growing alongside experienced engineers.</p>
+        </article>
       </div>
     </section>
 
     <!-- PROJECTS -->
     <section id="projects" class="section container">
-      <h2 class="section-title"><span class="num">02.</span> Projects</h2>
-
-      <p class="section-lead">
-        Company projects I've worked on. Out of respect for my employer, their code and details are confidential.
-      </p>
-      <div class="cards confidential-cards">
-        <article class="card card-private">
-          <p class="project-label">🔒 Company project · Confidential</p>
-          <h3>Water Assistant System</h3>
-          <p class="private-note">Details and source code are private.</p>
-        </article>
-        <article class="card card-private">
-          <p class="project-label">🔒 Company project · Confidential</p>
-          <h3>BRT</h3> <!-- TODO: full project name if you want, e.g. "BRT System" -->
-          <p class="private-note">Details and source code are private.</p>
-        </article>
+      <div class="section-head">
+        <p class="kicker">Projects</p>
+        <h2>What I've worked on</h2>
+        <p class="section-sub">Company projects are listed by title only. Out of respect for my employer, their details and code are confidential.</p>
       </div>
 
-      <h3 class="sub-title">Personal projects</h3>
-      <!-- TODO: add more projects by copying a .card block below -->
-      <div class="cards">
-        <article class="card">
-          <p class="project-label">Portfolio</p>
-          <h3>This website</h3>
-          <p>A fast, accessible, single-page portfolio in plain HTML, CSS and JavaScript, with a dark/light theme, responsive layout and no build step.</p>
-          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-          <div class="project-links">
-            <a href="https://github.com/eugentaborada3-lang" target="_blank" rel="noopener">Code ↗</a>
+      <div class="project-grid">
+        <article class="project project-private">
+          <div class="redacted" aria-hidden="true">
+            <span style="width:72%"></span><span style="width:90%"></span><span style="width:55%"></span>
+            <div class="lock">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-label"><span class="chip chip-private">Confidential</span> Company project</p>
+            <h3>Water Assistant System</h3>
+            <p>Details and source code are private.</p>
           </div>
         </article>
-        <article class="card card-dashed">
-          <p class="project-label">Next up</p>
-          <h3>More on the way</h3>
-          <p>I'm always building something new. Follow along on GitHub to see what I'm working on.</p>
-          <div class="project-links">
-            <a href="https://github.com/eugentaborada3-lang" target="_blank" rel="noopener">GitHub profile ↗</a>
+
+        <article class="project project-private">
+          <div class="redacted" aria-hidden="true">
+            <span style="width:85%"></span><span style="width:60%"></span><span style="width:78%"></span>
+            <div class="lock">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-label"><span class="chip chip-private">Confidential</span> Company project</p>
+            <h3>BRT</h3> <!-- TODO: full project name if you want, e.g. "BRT System" -->
+            <p>Details and source code are private.</p>
+          </div>
+        </article>
+
+        <!-- TODO: add personal projects by copying this article -->
+        <article class="project">
+          <div class="project-preview" aria-hidden="true">
+            <div class="mini-browser">
+              <div class="mini-bar"><i></i><i></i><i></i></div>
+              <div class="mini-page">
+                <b class="mini-h"></b><b class="mini-p"></b><b class="mini-p short"></b>
+                <div class="mini-row"><em></em><em></em></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-label"><span class="chip">Personal</span> Live</p>
+            <h3>Developer Portfolio</h3>
+            <p>This site. It's responsive, accessible, has a dark/light theme, needs no build step, and is deployed on GitHub Pages.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="project-links">
+              <a href="https://github.com/eugentaborada3-lang/eugentaborada3-lang.github.io" target="_blank" rel="noopener">Source ↗</a>
+            </div>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- HOW I WORK WITH AI -->
-    <section id="ai" class="section container">
-      <h2 class="section-title"><span class="num">03.</span> How I work with AI</h2>
-      <p class="section-lead">
-        AI coding tools are part of how software gets built now. I use them to ship faster, and I stay responsible for the code.
-      </p>
-      <div class="steps">
-        <div class="step">
-          <span class="step-n">1</span>
-          <h3>Plan first</h3>
-          <p>I write down requirements and break features into small tasks before I prompt anything, so the AI works from a clear spec.</p>
-        </div>
-        <div class="step">
-          <span class="step-n">2</span>
-          <h3>Build with AI</h3>
-          <p>I use AI assistants to scaffold, explore unfamiliar APIs and handle boilerplate, which leaves me more time for the hard problems.</p>
-        </div>
-        <div class="step">
-          <span class="step-n">3</span>
-          <h3>Review everything</h3>
-          <p>I read every change, make sure I understand it, and rewrite what doesn't fit. If I can't explain it, I don't ship it.</p>
-        </div>
-        <div class="step">
-          <span class="step-n">4</span>
-          <h3>Test &amp; iterate</h3>
-          <p>I run it, break it and fix it, and I commit in small, clear steps with descriptive messages.</p>
-        </div>
+    <!-- WORKFLOW -->
+    <section id="workflow" class="section container">
+      <div class="section-head">
+        <p class="kicker">How I work with AI</p>
+        <h2>AI speeds me up. I stay responsible for the code.</h2>
       </div>
+      <ol class="timeline">
+        <li>
+          <span class="tl-n">01</span>
+          <h3>Plan</h3>
+          <p>I start from the requirements and break features into small, clear tasks before writing a prompt.</p>
+        </li>
+        <li>
+          <span class="tl-n">02</span>
+          <h3>Build with AI</h3>
+          <p>I use AI assistants to scaffold code, explore APIs and handle boilerplate, so my focus goes to the hard parts.</p>
+        </li>
+        <li>
+          <span class="tl-n">03</span>
+          <h3>Review</h3>
+          <p>I read every change line by line and rewrite whatever doesn't fit the codebase or that I don't fully understand.</p>
+        </li>
+        <li>
+          <span class="tl-n">04</span>
+          <h3>Test &amp; ship</h3>
+          <p>I run it, try to break it and fix what fails. Then I commit in small steps with clear messages.</p>
+        </li>
+      </ol>
     </section>
 
     <!-- SKILLS -->
     <section id="skills" class="section container">
-      <h2 class="section-title"><span class="num">04.</span> Skills &amp; tools</h2>
+      <div class="section-head">
+        <p class="kicker">Skills &amp; tools</p>
+        <h2>My toolkit</h2>
+      </div>
       <!-- TODO: adjust to match what you actually know -->
       <div class="skills">
         <div class="skill-group">
-          <h3>Frontend</h3>
+          <h3><span class="sg-dot" style="--c:#38bdf8"></span>Frontend</h3>
           <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li><li>Svelte / SvelteKit</li></ul>
         </div>
         <div class="skill-group">
-          <h3>Backend &amp; data</h3>
+          <h3><span class="sg-dot" style="--c:#a78bfa"></span>Backend &amp; data</h3>
           <ul class="tags"><li>Go</li><li>REST APIs</li><li>MySQL</li></ul>
         </div>
         <div class="skill-group">
-          <h3>Tools</h3>
-          <ul class="tags"><li>Git &amp; GitHub</li><li>VS Code</li><li>npm / Vite</li><li>PWA / Service Workers</li></ul>
+          <h3><span class="sg-dot" style="--c:#34d399"></span>Tools</h3>
+          <ul class="tags"><li>Git &amp; GitHub</li><li>VS Code</li><li>npm / Vite</li><li>PWA</li></ul>
         </div>
         <div class="skill-group">
-          <h3>AI-assisted dev</h3>
-          <ul class="tags"><li>Claude Code</li><li>Prompting &amp; specs</li><li>Code review</li></ul>
+          <h3><span class="sg-dot" style="--c:#f472b6"></span>AI-assisted dev</h3>
+          <ul class="tags"><li>Claude Code</li><li>Prompting &amp; specs</li><li>AI code review</li></ul>
         </div>
       </div>
     </section>
 
+    <!-- ABOUT -->
+    <section id="about" class="section container">
+      <div class="about">
+        <div class="about-text">
+          <p class="kicker">About me</p>
+          <h2>Turning real-world problems into reliable software.</h2>
+          <p>
+            I'm a junior software developer from Cebu City, Philippines. I combine solid engineering fundamentals with modern AI tools,
+            so I can deliver more without cutting corners on quality. I've contributed to company systems used in production,
+            working on both the frontend and the backend.
+          </p>
+          <p>
+            I learn by building. I pick a real problem, break it into small pieces, and ship. I'm looking for a team where I can
+            contribute from day one, own features end to end, and keep growing alongside experienced engineers.
+          </p>
+        </div>
+        <ul class="facts">
+          <li><span>Role</span>AI-Assisted Junior Software Developer</li>
+          <li><span>Stack</span>SvelteKit · TypeScript · Go · MySQL</li>
+          <li><span>Location</span>Cebu City, Philippines</li>
+          <li><span>Work setup</span>Remote · On-site · Hybrid</li>
+          <li><span>Status</span><em class="status"><span class="pulse"></span>Available now</em></li>
+        </ul>
+      </div>
+    </section>
+
     <!-- CONTACT -->
-    <section id="contact" class="section container contact">
-      <h2 class="section-title center"><span class="num">05.</span> Let's work together</h2>
-      <p class="section-lead center">
-        I'm actively looking for junior software developer roles, remote or in Cebu. Do you have an opening, a question, or just want to say hi?
-        My inbox is open.
-      </p>
-      <a class="btn btn-primary btn-lg" href="mailto:eugentaborada21@gmail.com">Say hello</a>
-      <p class="contact-email"><a href="mailto:eugentaborada21@gmail.com">eugentaborada21@gmail.com</a> · <a href="https://github.com/eugentaborada3-lang" target="_blank" rel="noopener">GitHub</a></p>
+    <section id="contact" class="section container">
+      <div class="contact-card">
+        <p class="kicker">Contact</p>
+        <h2>Let's build something together.</h2>
+        <p>I'm actively looking for junior software developer roles, remote or in Cebu. If you have an opening, I'd love to hear about it.</p>
+        <div class="contact-actions">
+          <a class="btn btn-light btn-lg" href="mailto:eugentaborada21@gmail.com">Email me</a>
+          <button class="btn btn-outline-light btn-lg" id="copyEmail" data-email="eugentaborada21@gmail.com">
+            <span class="copy-label">Copy email</span>
+          </button>
+        </div>
+        <p class="contact-meta">eugentaborada21@gmail.com · <a href="https://github.com/eugentaborada3-lang" target="_blank" rel="noopener">github.com/eugentaborada3-lang</a></p>
+      </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container">
-      <p>© <span id="year"></span> Eugen Taborada · Built with HTML, CSS &amp; JS.</p>
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Eugen Taborada</p>
+      <p>Designed &amp; built with HTML, CSS &amp; JS · AI-assisted, human-reviewed</p>
     </div>
   </footer>
 
