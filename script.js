@@ -11,7 +11,11 @@ document.getElementById('themeToggle').addEventListener('click', () => {
 
 // ---------- Nav: background on scroll ----------
 const nav = document.getElementById('nav');
-const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 10);
+const toTop = document.getElementById('toTop');
+const onScroll = () => {
+  nav.classList.toggle('scrolled', window.scrollY > 10);
+  toTop.classList.toggle('show', window.scrollY > 700);
+};
 onScroll();
 window.addEventListener('scroll', onScroll, { passive: true });
 
@@ -44,11 +48,33 @@ const io = new IntersectionObserver(
   }),
   { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
 );
-revealEls.forEach((el, i) => {
+revealEls.forEach((el) => {
   // small stagger for items in the same grid
   const siblings = el.parentElement ? [...el.parentElement.children] : [];
   el.style.transitionDelay = `${Math.min(siblings.indexOf(el), 4) * 70}ms`;
   io.observe(el);
+});
+
+// Safety net: never leave content hidden that's already on screen
+const revealInView = () => {
+  revealEls.forEach((el) => {
+    if (el.classList.contains('visible')) return;
+    const r = el.getBoundingClientRect();
+    if (r.top < window.innerHeight && r.bottom > 0) {
+      el.classList.add('visible');
+      io.unobserve(el);
+    }
+  });
+};
+let scrollTimer;
+window.addEventListener('scroll', () => {
+  clearTimeout(scrollTimer);
+  scrollTimer = setTimeout(revealInView, 150);
+}, { passive: true });
+window.addEventListener('load', () => {
+  revealInView();
+  // turn on smooth scrolling only after the first (instant) jump to a #section
+  requestAnimationFrame(() => root.classList.add('smooth'));
 });
 
 // ---------- Active nav link ----------
